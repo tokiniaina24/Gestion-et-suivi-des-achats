@@ -9,18 +9,45 @@ Projet de stage L3 (ENI) — cahier des charges dans `specs/`, spécifications d
 
 **0. Lancer Docker Desktop** et attendre qu'il soit prêt (`docker info` doit répondre sans erreur).
 
-Puis, depuis la racine du projet, dans **trois terminaux** :
+Puis ouvrir **trois terminaux**, chacun placé à la racine du projet, et taper les commandes **une ligne à la fois**.
 
-```bash
+> Sous Windows PowerShell, n'enchaînez pas les commandes avec `&&` : PowerShell 5.1 (celui de Windows)
+> ne le reconnaît pas et affiche « Le jeton « && » n'est pas un séparateur d'instruction valide ».
+
+**Windows (PowerShell)**
+
+```powershell
 # Terminal 1 — base PostgreSQL (Docker, port 5433)
-cd backend && docker compose up -d
+cd backend
+docker compose up -d
 
 # Terminal 2 — API Spring Boot (port 8080)
-cd backend && ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
-#   Windows PowerShell : .\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev"
+cd backend
+.\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev"
 
 # Terminal 3 — interface Next.js (port 3000)
-cd frontend && npm install && npm run build && npm start
+cd frontend
+npm install
+npm run build
+npm start
+```
+
+**Linux / macOS / Git Bash**
+
+```bash
+# Terminal 1
+cd backend
+docker compose up -d
+
+# Terminal 2
+cd backend
+./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+
+# Terminal 3
+cd frontend
+npm install
+npm run build
+npm start
 ```
 
 - Le backend est prêt quand il affiche `Started ProjetGestApplication`. Les migrations Flyway
@@ -30,7 +57,7 @@ cd frontend && npm install && npm run build && npm start
   (autres comptes : voir *Comptes de démonstration*).
 - `npm install` et `npm run build` ne sont nécessaires qu'au premier lancement ou après une modification du
   code frontend. Sinon, `npm start` suffit. Pour développer avec rechargement à chaud, utiliser `npm run dev`
-  à la place de `npm run build && npm start`.
+  à la place de `npm run build` puis `npm start`.
 
 Détails, prérequis et dépannage dans les sections ci-dessous.
 
@@ -151,10 +178,18 @@ Le mot de passe administrateur se change par `APP_BOOTSTRAP_ADMIN_PASSWORD` ; il
 
 ## Vérifications
 
+Depuis `backend/` :
+
 ```bash
-cd backend  && ./mvnw verify      # 24 tests : domaine, sécurité, documents, recherche, paramétrage
-cd frontend && npm run lint && npm run build
-cd frontend && npm run e2e        # parcours complet Playwright (serveurs démarrés)
+./mvnw verify          # Windows : .\mvnw.cmd verify — 24 tests : domaine, sécurité, documents, recherche, paramétrage
+```
+
+Depuis `frontend/` :
+
+```bash
+npm run lint
+npm run build
+npm run e2e            # parcours complet Playwright (serveurs démarrés)
 ```
 
 Guide de lancement, options, artefacts et dépannage : `docs/tests-e2e.md`.
