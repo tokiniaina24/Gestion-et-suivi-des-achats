@@ -169,6 +169,8 @@ Le mot de passe administrateur se change par `APP_BOOTSTRAP_ADMIN_PASSWORD` ; il
 
 | Symptôme | Cause / solution |
 | --- | --- |
+| PowerShell : `npm : Impossible de charger le fichier ...\npm.ps1, car l'exécution de scripts est désactivée` | Politique d'exécution Windows trop stricte. Une fois pour toutes : `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (répondre `O`), puis rouvrir le terminal. Sans rien modifier : taper `npm.cmd` à la place de `npm` (ex. `npm.cmd install`). |
+| PowerShell : `Le jeton « && » n'est pas un séparateur d'instruction valide` | PowerShell 5.1 ne connaît pas `&&` : taper les commandes une par une. |
 | `failed to connect to the docker API ... dockerDesktopLinuxEngine` | Docker Desktop n'est pas lancé : le démarrer, attendre que `docker info` réponde, relancer l'étape 1. |
 | `Bind for 0.0.0.0:5433 failed: port is already allocated` | Le port est déjà pris : utiliser `DB_PORT=<autre port>` et adapter `DB_URL`. |
 | Backend : `Connection refused` / `password authentication failed` | La base Docker n'est pas démarrée, ou le backend vise un autre PostgreSQL (vérifier le port dans `DB_URL`). |
