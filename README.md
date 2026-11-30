@@ -14,47 +14,79 @@ Projet de stage L3 (ENI) — cahier des charges dans `specs/`, spécifications d
 | Base | PostgreSQL 16 | `backend/compose.yaml` |
 | API | REST JSON `/api/v1`, OpenAPI (springdoc) | `docs/specs/05-api-rest.md` |
 
+## Prérequis
+
+| Outil | Version | Vérifier avec |
+| --- | --- | --- |
+| Java (JDK) | 17 ou plus (testé avec Temurin 21) | `java -version` |
+| Node.js / npm | Node 20 ou plus | `node -v` |
+| Docker Desktop (ou Podman) | démarré avant l'étape 1 | `docker info` |
+
+Maven n'est pas nécessaire : le wrapper `mvnw` / `mvnw.cmd` le télécharge.
+
 ## Démarrage
 
-### 1. Base de données
+Ouvrir **trois terminaux** à la racine du projet. Ils restent ouverts pendant toute la session.
+
+### 1. Base de données (PostgreSQL dans Docker)
 
 ```bash
 cd backend
 docker compose up -d          # ou : podman compose up -d
 ```
 
-Crée la base `projet_gest` (utilisateur `projet`, mot de passe `secret`, port 5432).
+Crée la base `projet_gest` (utilisateur `projet`, mot de passe `secret`), exposée sur le port **5433** de la machine.
+On évite volontairement 5432 pour ne pas entrer en conflit avec un PostgreSQL installé localement.
+Pour choisir un autre port : `DB_PORT=5434 docker compose up -d` (et adapter `DB_URL`, voir *Configuration*).
 Les migrations Flyway s'appliquent automatiquement au démarrage du backend.
 
-### 2. Backend
+Arrêter la base : `docker compose stop`. Repartir d'une base vide : `docker compose down -v`.
+
+### 2. Backend (Spring Boot, port 8080)
 
 ```bash
 cd backend
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
 ```
 
+Sous Windows (PowerShell / cmd) :
+
+```powershell
+cd backend
+.\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev"
+```
+
+Le backend est prêt quand le terminal affiche `Started ProjetGestApplication`. Au premier lancement,
+le téléchargement des dépendances Maven prend quelques minutes.
+
 - API : http://localhost:8080/api/v1
-- Diagnostic : http://localhost:8080/api/v1/system/info
+- Diagnostic (authentification requise) : http://localhost:8080/api/v1/system/info
 - Swagger UI (profil `dev`) : http://localhost:8080/swagger-ui.html
 - OpenAPI : http://localhost:8080/v3/api-docs
 
-### 3. Frontend
+### 3. Frontend (Next.js, port 3000)
 
 ```bash
 cd frontend
-npm install
+npm install        # première fois uniquement
 npm run dev
 ```
 
-- Application : http://localhost:3000
+- Application : http://localhost:3000 (se connecter avec un des *comptes de démonstration* ci-dessous)
 
 ## Configuration
 
-Copier `.env.example` en `.env` et adapter si besoin. Variables principales :
+Les valeurs par défaut suffisent pour le développement local : aucun fichier `.env` n'est nécessaire.
+
+> **Attention :** ni Spring Boot ni Next.js ne lisent automatiquement le `.env` de la racine.
+> `.env.example` liste les variables disponibles. Pour les surcharger :
+> - **backend** : définir les variables dans le terminal avant `mvnw`
+>   (bash : `export DB_URL=...` ; PowerShell : `$env:DB_URL="..."`) ;
+> - **frontend** : créer `frontend/.env.local` (par exemple `NEXT_PUBLIC_API_URL=...`), puis relancer `npm run dev`.
 
 | Variable | Défaut | Rôle |
 | --- | --- | --- |
-| `DB_URL` | `jdbc:postgresql://localhost:5432/projet_gest` | Connexion PostgreSQL |
+| `DB_URL` | `jdbc:postgresql://localhost:5433/projet_gest` | Connexion PostgreSQL |
 | `DB_USER` / `DB_PASSWORD` | `projet` / `secret` | Identifiants de la base |
 | `JWT_SECRET` | valeur de dev | Secret HS256 (≥ 32 octets, obligatoire en production) |
 | `CORS_ORIGINS` | `http://localhost:3000` | Origines autorisées |
@@ -72,6 +104,17 @@ Créés automatiquement au premier démarrage si la base ne contient aucun compt
 | `gestionnaire@example.mg` | `Demo@2026x` | Gestionnaire achats |
 
 Le mot de passe administrateur se change par `APP_BOOTSTRAP_ADMIN_PASSWORD` ; il doit être modifié à la première connexion.
+
+## Dépannage
+
+| Symptôme | Cause / solution |
+| --- | --- |
+| `failed to connect to the docker API ... dockerDesktopLinuxEngine` | Docker Desktop n'est pas lancé : le démarrer, attendre que `docker info` réponde, relancer l'étape 1. |
+| `Bind for 0.0.0.0:5433 failed: port is already allocated` | Le port est déjà pris : utiliser `DB_PORT=<autre port>` et adapter `DB_URL`. |
+| Backend : `Connection refused` / `password authentication failed` | La base Docker n'est pas démarrée, ou le backend vise un autre PostgreSQL (vérifier le port dans `DB_URL`). |
+| Backend : `Port 8080 was already in use` | Un autre backend tourne déjà : l'arrêter, ou lancer avec `SERVER_PORT=8081` (et adapter `NEXT_PUBLIC_API_URL` et `CORS_ORIGINS`). |
+| Frontend : erreur réseau ou CORS à la connexion | Le backend n'est pas démarré, ou `CORS_ORIGINS` ne contient pas l'URL du front. |
+| `/api/v1/system/info` renvoie 401 | Comportement normal : la route exige un jeton (se connecter d'abord). |
 
 ## Vérifications
 
