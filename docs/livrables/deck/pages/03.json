@@ -1,0 +1,466 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "LE PARCOURS"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Six étapes, une seule chaîne"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 900,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 15,
+              "text": "Chaque transition est gardée par l'état courant et journalisée avec son acteur."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 950,
+      "x": 80,
+      "y": 152
+    },
+    {
+      "fill": "#DCE3EA",
+      "h": 2,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1060,
+      "x": 110,
+      "y": 392
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 132,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "1"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 132,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Demande"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "Numéro DA à la soumission"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 60,
+      "y": 430
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 322,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 322,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Validation"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "Un ou deux niveaux"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 250,
+      "y": 430
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 512,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "3"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 512,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Devis"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "Écarts et budget"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 440,
+      "y": 430
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 702,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "4"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 702,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Commande"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "BC, envoi, PDF"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 630,
+      "y": 430
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 892,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "5"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 892,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Réception"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "Partielle ou totale"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 820,
+      "y": 430
+    },
+    {
+      "fill": "#2BB3A3",
+      "h": 36,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 36,
+      "x": 1092,
+      "y": 375
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#FFFFFF",
+              "sizePt": 13,
+              "text": "6"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 36,
+      "x": 1092,
+      "y": 381
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "align": "center",
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 14,
+              "text": "Inventaire"
+            }
+          ],
+          "spaceAfterPt": 4
+        },
+        {
+          "align": "center",
+          "lineSpacingPct": 115,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 11.5,
+              "text": "Numéro INFO, état"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 180,
+      "x": 1020,
+      "y": 430
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "DA → devis → BC → BR → INFO : quatre séries de numéros, aucune ambiguïté."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 950,
+      "x": 80,
+      "y": 592
+    }
+  ],
+  "layout": "timeline_horizontal",
+  "title": "Six étapes, une seule chaîne",
+  "type": "content"
+}

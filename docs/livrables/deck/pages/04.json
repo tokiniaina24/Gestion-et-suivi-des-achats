@@ -1,0 +1,334 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "LA STACK"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Trois couches, des choix assumés"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1000,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 300,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 80,
+      "y": 200
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 11.5,
+              "text": "FRONTEND"
+            }
+          ],
+          "spaceAfterPt": 6
+        },
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 20,
+              "text": "Next.js 16"
+            }
+          ],
+          "spaceAfterPt": 14
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "App Router, React 19"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "TypeScript strict"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Tailwind v4, primitives maison"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "TanStack Query v5"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 106,
+      "y": 228
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 300,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 450,
+      "y": 200
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 11.5,
+              "text": "BACKEND"
+            }
+          ],
+          "spaceAfterPt": 6
+        },
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 20,
+              "text": "Spring Boot 4.1"
+            }
+          ],
+          "spaceAfterPt": 14
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Java 17, Web MVC"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Spring Security, JWT"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Data JPA + JdbcClient"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Flyway V1 → V9, OpenPDF"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 476,
+      "y": 228
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 300,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 820,
+      "y": 200
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 11.5,
+              "text": "DONNÉES"
+            }
+          ],
+          "spaceAfterPt": 6
+        },
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 20,
+              "text": "PostgreSQL 16"
+            }
+          ],
+          "spaceAfterPt": 14
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Contraintes et index partiels"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Index trigram (recherche)"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Journal append-only"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Suppression logique"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 846,
+      "y": 228
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Aucun broker, aucun cache externe : trois processus suffisent à la démonstration."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 950,
+      "x": 80,
+      "y": 600
+    }
+  ],
+  "layout": "three_column_cards",
+  "title": "Trois couches, des choix assumés",
+  "type": "content"
+}

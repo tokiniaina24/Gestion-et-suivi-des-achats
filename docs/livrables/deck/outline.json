@@ -1,0 +1,82 @@
+{
+  "core_hook": "Six étapes numérotées remplacent des demandes dispersées, et chaque garde-fou est tenu par la base plutôt que par l'écran.",
+  "pages": [
+    {
+      "brief": "Titre principal, sous-titre sur la chaîne du besoin à l'inventaire, ligne de contexte (stage L3 ENI, stack) ; bloc de droite S0 → S11, 11 sprints livrés.",
+      "image_queries": [],
+      "layout": "cover_typography_hero",
+      "title": "Gestion et suivi des achats",
+      "type": "cover"
+    },
+    {
+      "brief": "Trois cartes : demandes dispersées, traçabilité incomplète, budget constaté après engagement. Phrase de clôture sur l'objectif : une seule chaîne.",
+      "image_queries": [],
+      "layout": "three_column_cards",
+      "title": "Un besoin réel, un processus opaque",
+      "type": "content"
+    },
+    {
+      "brief": "Frise de six étapes : demande (numéro DA à la soumission), validation (un ou deux niveaux), devis (comparaison et budget), commande (BC, envoi, PDF), réception (partielle, PV), inventaire (numéro INFO, affectation).",
+      "image_queries": [],
+      "layout": "timeline_horizontal",
+      "title": "Six étapes, une seule chaîne",
+      "type": "content"
+    },
+    {
+      "brief": "Trois colonnes : Frontend Next.js 16 / React 19 / TypeScript / Tailwind v4 / TanStack Query et Table v8 ; Backend Spring Boot 4.1 / Java 17 / Web MVC / Security JWT / Data JPA / Flyway V1-V9 / OpenPDF ; Données PostgreSQL 16 / contraintes / index trigram / audit append-only.",
+      "image_queries": [],
+      "layout": "three_column_cards",
+      "title": "Trois couches, des choix assumés",
+      "type": "content"
+    },
+    {
+      "brief": "Six indicateurs : 11 sprints, 62,5 jours, 21 tests backend, 1 scénario E2E de 12 s, 9 migrations Flyway, 5 rôles métier.",
+      "image_queries": [],
+      "layout": "kpi_cards_row",
+      "title": "Onze sprints, une chaîne complète",
+      "type": "data"
+    },
+    {
+      "brief": "Deux colonnes : référentiels et identité (agences, services, catégories, articles, fournisseurs, utilisateurs, rôles) contre flux et traces (demandes, devis, commandes, réceptions, affectations, documents, notifications, audit).",
+      "image_queries": [],
+      "layout": "two_column_comparison",
+      "title": "Onze tables, deux familles",
+      "type": "content"
+    },
+    {
+      "brief": "Trois cartes : un seul devis retenu (index unique partiel et transaction), budget contrôlé (422 sauf justification), quantités bornées (restant et verrou pessimiste). Note sur l'auto-validation interdite.",
+      "image_queries": [],
+      "layout": "three_column_cards",
+      "title": "Les règles tiennent en base, pas à l'écran",
+      "type": "content"
+    },
+    {
+      "brief": "Barres p95 sur 50 000 demandes : liste 91 ms, liste filtrée 42 ms, numéro 34 ms, globale 14 ms, tableau de bord 7 ms, terme fréquent 161 ms. Insight : index trigram V9, 130 → 34 ms.",
+      "image_queries": [],
+      "layout": "chart_with_insight",
+      "title": "p95 sous 400 ms sur 50 000 demandes",
+      "type": "data"
+    },
+    {
+      "brief": "Deux colonnes : identité et accès (JWT 15 min, refresh HttpOnly, cinq rôles, périmètre serveur, séparation des tâches) contre surface d'attaque (CSP, HSTS, 429 après 10 échecs, uploads 10 Mo, erreurs problem+json).",
+      "image_queries": [],
+      "layout": "two_column_comparison",
+      "title": "Défense en profondeur, vérifiée",
+      "type": "content"
+    },
+    {
+      "brief": "Texte à gauche sur les huit indicateurs, la courbe six mois et le filtrage par rôle ; capture du tableau de bord à droite.",
+      "image_queries": [],
+      "layout": "left_text_right_image",
+      "title": "Le tableau de bord décide, il ne décore pas",
+      "type": "content"
+    },
+    {
+      "brief": "Grand titre 10 minutes, trois puces sur le parcours rejouable, comptes prêts et documents de référence ; mention Merci.",
+      "image_queries": [],
+      "layout": "closing_thank_you",
+      "title": "Dix minutes pour rejouer la chaîne",
+      "type": "closing"
+    }
+  ]
+}

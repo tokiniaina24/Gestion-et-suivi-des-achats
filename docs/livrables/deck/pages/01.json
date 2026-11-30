@@ -1,0 +1,150 @@
+{
+  "background": "#0E1A2B",
+  "elements": [
+    {
+      "fill": "#0E1A2B",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "fill": "#14263C",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 400,
+      "x": 880,
+      "y": 0
+    },
+    {
+      "fill": "#2BB3A322",
+      "h": 260,
+      "shape": "ellipse",
+      "type": "shape",
+      "w": 260,
+      "x": 950,
+      "y": 450
+    },
+    {
+      "h": 22,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 13,
+              "text": "STAGE L3 · ENI · 2026"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 148
+    },
+    {
+      "h": 160,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#F7F8FA",
+              "sizePt": 52,
+              "text": "Gestion et suivi"
+            }
+          ],
+          "spaceAfterPt": 0
+        },
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#F7F8FA",
+              "sizePt": 52,
+              "text": "des achats"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 760,
+      "x": 80,
+      "y": 192
+    },
+    {
+      "h": 90,
+      "paragraphs": [
+        {
+          "lineSpacingPct": 125,
+          "runs": [
+            {
+              "color": "#B9C6D3",
+              "sizePt": 19,
+              "text": "De l'expression du besoin à l'inventaire : une chaîne unique, numérotée et traçable."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 620,
+      "x": 80,
+      "y": 378
+    },
+    {
+      "h": 22,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#8FA3B8",
+              "sizePt": 13,
+              "text": "Next.js 16 · Spring Boot 4.1 · PostgreSQL 16"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 700,
+      "x": 80,
+      "y": 618
+    },
+    {
+      "h": 120,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#F7F8FA",
+              "sizePt": 34,
+              "text": "S0 → S11"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "runs": [
+            {
+              "color": "#B9C6D3",
+              "sizePt": 14,
+              "text": "11 sprints livrés"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 280,
+      "x": 936,
+      "y": 250
+    }
+  ],
+  "layout": "cover_typography_hero",
+  "title": "Gestion et suivi des achats",
+  "type": "cover"
+}

@@ -1,0 +1,35 @@
+# --- Java / Maven ---
+backend/target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# --- Node / Next.js ---
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# --- Environnement et secrets ---
+.env
+.env.*
+!.env.example
+backend/storage/
+
+# --- Outils ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+
+# --- Divers ---
+.docker/
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
+docs/livrables/preview*/
+docs/livrables/deck/shots*/

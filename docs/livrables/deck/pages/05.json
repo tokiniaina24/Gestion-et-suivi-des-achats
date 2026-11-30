@@ -1,0 +1,325 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "LE PROJET EN CHIFFRES"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Onze sprints, une chaîne complète"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1000,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 80,
+      "y": 220
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "11"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "sprints livrés, S0 → S11"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 108,
+      "y": 246
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 460,
+      "y": 220
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "62,5"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "jours de développement"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 488,
+      "y": 246
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 840,
+      "y": 220
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "21"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "tests backend, zéro échec"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 868,
+      "y": 246
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 80,
+      "y": 390
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "1"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "scénario E2E, 12 secondes"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 108,
+      "y": 416
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 460,
+      "y": 390
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "9"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "migrations Flyway appliquées"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 488,
+      "y": 416
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 140,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 360,
+      "x": 840,
+      "y": 390
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 40,
+              "text": "5"
+            }
+          ],
+          "spaceAfterPt": 2
+        },
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "rôles, un périmètre par rôle"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 300,
+      "x": 868,
+      "y": 416
+    },
+    {
+      "h": 22,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12,
+              "text": "Recette, mesures et dette documentées dans 13-recette.md."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 900,
+      "x": 80,
+      "y": 594
+    }
+  ],
+  "layout": "kpi_cards_row",
+  "title": "Onze sprints, une chaîne complète",
+  "type": "data"
+}

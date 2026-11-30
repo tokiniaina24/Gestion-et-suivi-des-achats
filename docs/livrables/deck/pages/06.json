@@ -1,0 +1,245 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "LE MODÈLE"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Onze tables, deux familles"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1000,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 290,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 540,
+      "x": 80,
+      "y": 200
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 18,
+              "text": "Référentiels et identité"
+            }
+          ],
+          "spaceAfterPt": 12
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Agences, services, catégories, articles"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Fournisseurs et leurs catégories"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Utilisateurs, rôles, jetons de session"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Règles de workflow et séquences"
+            }
+          ],
+          "spaceAfterPt": 14
+        },
+        {
+          "runs": [
+            {
+              "color": "#8FA3B8",
+              "sizePt": 11.5,
+              "text": "Stables : semés en V1, administrés par l'interface."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 488,
+      "x": 106,
+      "y": 228
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 290,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 540,
+      "x": 660,
+      "y": 200
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 18,
+              "text": "Flux et traces"
+            }
+          ],
+          "spaceAfterPt": 12
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Demandes, lignes, approbations"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Devis, commandes et lignes"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Réceptions, affectations"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Documents, notifications, journal"
+            }
+          ],
+          "spaceAfterPt": 14
+        },
+        {
+          "runs": [
+            {
+              "color": "#8FA3B8",
+              "sizePt": 11.5,
+              "text": "Immuables : suppression logique, journal append-only."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 488,
+      "x": 686,
+      "y": 228
+    },
+    {
+      "h": 22,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Montants numeric(15,2) · quantités numeric(12,2) · aucun calcul monétaire côté client."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1100,
+      "x": 80,
+      "y": 600
+    }
+  ],
+  "layout": "two_column_comparison",
+  "title": "Onze tables, deux familles",
+  "type": "content"
+}

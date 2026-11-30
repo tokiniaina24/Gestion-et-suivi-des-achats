@@ -1,0 +1,16 @@
+# Profil production : documentation d'API fermée, journaux sobres.
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+
+logging:
+  level:
+    root: INFO
+    mg.udx.projet_gest: INFO

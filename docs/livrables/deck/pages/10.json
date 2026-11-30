@@ -1,0 +1,144 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "PILOTAGE"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 100,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 30,
+              "text": "Le tableau de bord décide, il ne décore pas"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 480,
+      "x": 80,
+      "y": 100
+    },
+    {
+      "h": 320,
+      "paragraphs": [
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Huit indicateurs : demandes, commandes, réceptions, montant"
+            }
+          ],
+          "spaceAfterPt": 10
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Courbe six mois, catégories, top fournisseurs"
+            }
+          ],
+          "spaceAfterPt": 10
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Filtres période et agence, périmètre du rôle"
+            }
+          ],
+          "spaceAfterPt": 10
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Agrégats SQL, cache de 60 secondes"
+            }
+          ],
+          "spaceAfterPt": 10
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 13,
+              "text": "Raccourcis vers les validations et réceptions attendues"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 460,
+      "x": 80,
+      "y": 230
+    },
+    {
+      "h": 420,
+      "type": "image",
+      "url": "/mnt/disk_2/Projects/projet-nom/docs/screenshots/s9-dashboard.png",
+      "w": 600,
+      "x": 600,
+      "y": 170
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#8FA3B8",
+              "sizePt": 11,
+              "text": "Capture : tableau de bord gestionnaire, jeu de démonstration."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 600,
+      "y": 602
+    }
+  ],
+  "layout": "left_text_right_image",
+  "title": "Le tableau de bord décide, il ne décore pas",
+  "type": "content"
+}

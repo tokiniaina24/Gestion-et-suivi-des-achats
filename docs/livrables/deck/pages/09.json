@@ -1,0 +1,225 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "SÉCURITÉ"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Défense en profondeur, vérifiée"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1000,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 350,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 540,
+      "x": 80,
+      "y": 200
+    },
+    {
+      "h": 310,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 18,
+              "text": "Identité et accès"
+            }
+          ],
+          "spaceAfterPt": 12
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "JWT de 15 minutes, refresh en cookie HttpOnly"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Cinq rôles, périmètre appliqué côté serveur"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "@PreAuthorize doublé de specifications"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Séparation des tâches sur la validation"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 488,
+      "x": 106,
+      "y": 228
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 350,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 540,
+      "x": 660,
+      "y": 200
+    },
+    {
+      "h": 310,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 18,
+              "text": "Surface d'attaque"
+            }
+          ],
+          "spaceAfterPt": 12
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "CSP default-src none, HSTS, frame-options"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Dix échecs par minute puis 429"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Uploads : liste blanche MIME, 10 Mo, SHA-256"
+            }
+          ],
+          "spaceAfterPt": 8
+        },
+        {
+          "bullet": true,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Erreurs problem+json, jamais de stacktrace"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 488,
+      "x": 686,
+      "y": 228
+    },
+    {
+      "h": 22,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Trois tests dédiés : en-têtes, 401/403/404, limitation des tentatives (SecurityHardeningTest)."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1100,
+      "x": 80,
+      "y": 585
+    }
+  ],
+  "layout": "two_column_comparison",
+  "title": "Défense en profondeur, vérifiée",
+  "type": "content"
+}

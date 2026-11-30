@@ -1,0 +1,283 @@
+{
+  "background": "#F7F8FA",
+  "elements": [
+    {
+      "fill": "#F7F8FA",
+      "h": 720,
+      "shape": "rect",
+      "type": "shape",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "h": 20,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 12,
+              "text": "LE CONSTAT"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 600,
+      "x": 80,
+      "y": 64
+    },
+    {
+      "h": 48,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 32,
+              "text": "Un besoin réel, un processus opaque"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 1000,
+      "x": 80,
+      "y": 92
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 250,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 80,
+      "y": 220
+    },
+    {
+      "h": 32,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 22,
+              "text": "01"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 106,
+      "y": 244
+    },
+    {
+      "h": 26,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 17,
+              "text": "Demandes dispersées"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 106,
+      "y": 296
+    },
+    {
+      "h": 130,
+      "paragraphs": [
+        {
+          "lineSpacingPct": 125,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Courriels, tableurs, fiches papier : aucune source unique, aucun numéro commun."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 106,
+      "y": 344
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 250,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 450,
+      "y": 220
+    },
+    {
+      "h": 32,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 22,
+              "text": "02"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 476,
+      "y": 244
+    },
+    {
+      "h": 26,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 17,
+              "text": "Traçabilité incomplète"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 476,
+      "y": 296
+    },
+    {
+      "h": 130,
+      "paragraphs": [
+        {
+          "lineSpacingPct": 125,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Impossible de relier un bien livré à sa demande, à son devis et à son fournisseur."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 476,
+      "y": 344
+    },
+    {
+      "fill": "#FFFFFF",
+      "h": 250,
+      "shape": "roundRect",
+      "stroke": {
+        "color": "#DCE3EA",
+        "widthPt": 1
+      },
+      "type": "shape",
+      "w": 340,
+      "x": 820,
+      "y": 220
+    },
+    {
+      "h": 32,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#2BB3A3",
+              "sizePt": 22,
+              "text": "03"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 846,
+      "y": 244
+    },
+    {
+      "h": 26,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "bold": true,
+              "color": "#0E1A2B",
+              "sizePt": 17,
+              "text": "Budget non maîtrisé"
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 846,
+      "y": 296
+    },
+    {
+      "h": 130,
+      "paragraphs": [
+        {
+          "lineSpacingPct": 125,
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 12.5,
+              "text": "Les engagements sont constatés après coup, sans contrôle au moment du devis."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 288,
+      "x": 846,
+      "y": 344
+    },
+    {
+      "h": 24,
+      "paragraphs": [
+        {
+          "runs": [
+            {
+              "color": "#5B6B7F",
+              "sizePt": 14,
+              "text": "Objectif : une seule chaîne, du besoin exprimé au bien inventorié."
+            }
+          ]
+        }
+      ],
+      "type": "text",
+      "w": 900,
+      "x": 80,
+      "y": 572
+    }
+  ],
+  "layout": "three_column_cards",
+  "title": "Un besoin réel, un processus opaque",
+  "type": "content"
+}
