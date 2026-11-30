@@ -5,6 +5,35 @@ jusqu'à la réception et l'affectation, avec traçabilité complète.
 
 Projet de stage L3 (ENI) — cahier des charges dans `specs/`, spécifications dans `docs/specs/`.
 
+## 🚀 Démarrage rapide en local
+
+**0. Lancer Docker Desktop** et attendre qu'il soit prêt (`docker info` doit répondre sans erreur).
+
+Puis, depuis la racine du projet, dans **trois terminaux** :
+
+```bash
+# Terminal 1 — base PostgreSQL (Docker, port 5433)
+cd backend && docker compose up -d
+
+# Terminal 2 — API Spring Boot (port 8080)
+cd backend && ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+#   Windows PowerShell : .\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev"
+
+# Terminal 3 — interface Next.js (port 3000)
+cd frontend && npm install && npm run build && npm start
+```
+
+- Le backend est prêt quand il affiche `Started ProjetGestApplication`. Les migrations Flyway
+  (10 au premier lancement) s'appliquent automatiquement.
+- Lancer le frontend **une fois le backend démarré**, puis ouvrir **http://localhost:3000**.
+- Se connecter avec `demandeur@example.mg` / `Demo@2026x`
+  (autres comptes : voir *Comptes de démonstration*).
+- `npm install` et `npm run build` ne sont nécessaires qu'au premier lancement ou après une modification du
+  code frontend. Sinon, `npm start` suffit. Pour développer avec rechargement à chaud, utiliser `npm run dev`
+  à la place de `npm run build && npm start`.
+
+Détails, prérequis et dépannage dans les sections ci-dessous.
+
 ## Stack
 
 | Couche | Technologie | Dossier |
@@ -69,8 +98,12 @@ le téléchargement des dépendances Maven prend quelques minutes.
 ```bash
 cd frontend
 npm install        # première fois uniquement
-npm run dev
+npm run build      # première fois, puis après chaque modification du frontend
+npm start
 ```
+
+Pour développer avec rechargement à chaud : `npm run dev` (à la place de `build` + `start`).
+`NEXT_PUBLIC_API_URL` est figé au moment du `npm run build` : relancer le build si vous changez cette variable.
 
 - Application : http://localhost:3000 (se connecter avec un des *comptes de démonstration* ci-dessous)
 
