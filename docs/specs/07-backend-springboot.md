@@ -174,7 +174,7 @@ public interface StoragePort {
 spring:
   application.name: projet-gest
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/projet_gest}
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/projet_gest}
     username: ${DB_USER:myuser}
     password: ${DB_PASSWORD:secret}
   jpa:
